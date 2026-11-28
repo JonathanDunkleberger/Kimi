@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T12:07:38.505376+00:00",
+  "updatedAt": "2026-11-28T18:06:15.392581+00:00",
   "sources": [
     "vct_history",
     "vlr",
@@ -295,22 +295,6 @@
       "source": "vlr"
     },
     {
-      "playerId": "val-12289",
-      "name": "siraphop",
-      "team": "Sala",
-      "game": "VALORANT",
-      "imageUrl": "",
-      "maps": 8,
-      "kills": 157,
-      "deaths": 94,
-      "assists": 63,
-      "rating": 1.44,
-      "acs": 276,
-      "damage": null,
-      "hsPercent": 21.0,
-      "source": "vlr"
-    },
-    {
       "playerId": "val-50235",
       "name": "q1ng",
       "team": "VLR",
@@ -343,19 +327,19 @@
       "source": "vlr"
     },
     {
-      "playerId": "val-59468",
-      "name": "FIGHT",
-      "team": "Four",
+      "playerId": "val-56062",
+      "name": "deviceHP",
+      "team": "FCY",
       "game": "VALORANT",
       "imageUrl": "",
-      "maps": 5,
-      "kills": 116,
-      "deaths": 73,
-      "assists": 31,
+      "maps": 7,
+      "kills": 98,
+      "deaths": 58,
+      "assists": 58,
       "rating": 1.44,
-      "acs": 318,
+      "acs": 242,
       "damage": null,
-      "hsPercent": 31.0,
+      "hsPercent": 30.0,
       "source": "vlr"
     },
     {
@@ -439,22 +423,6 @@
       "source": "vlr"
     },
     {
-      "playerId": "val-31482",
-      "name": "ERIMINOS",
-      "team": "YG",
-      "game": "VALORANT",
-      "imageUrl": "",
-      "maps": 8,
-      "kills": 163,
-      "deaths": 101,
-      "assists": 65,
-      "rating": 1.42,
-      "acs": 260,
-      "damage": null,
-      "hsPercent": 36.0,
-      "source": "vlr"
-    },
-    {
       "playerId": "val-31830",
       "name": "Jiha",
       "team": "FY",
@@ -519,6 +487,22 @@
       "source": "vlr"
     },
     {
+      "playerId": "val-75755",
+      "name": "heavenly",
+      "team": "VLR",
+      "game": "VALORANT",
+      "imageUrl": "",
+      "maps": 7,
+      "kills": 139,
+      "deaths": 88,
+      "assists": 37,
+      "rating": 1.42,
+      "acs": 276,
+      "damage": null,
+      "hsPercent": 29.0,
+      "source": "vlr"
+    },
+    {
       "playerId": "val-7745",
       "name": "Yoshiii",
       "team": "RC",
@@ -564,22 +548,6 @@
       "acs": 258,
       "damage": null,
       "hsPercent": 30.0,
-      "source": "vlr"
-    },
-    {
-      "playerId": "val-41701",
-      "name": "ki1wsy",
-      "team": "MTV",
-      "game": "VALORANT",
-      "imageUrl": "",
-      "maps": 8,
-      "kills": 141,
-      "deaths": 84,
-      "assists": 53,
-      "rating": 1.41,
-      "acs": 253,
-      "damage": null,
-      "hsPercent": 24.0,
       "source": "vlr"
     },
     {
@@ -700,10 +668,10 @@
       "team": "AQ",
       "game": "VALORANT",
       "imageUrl": "",
-      "maps": 31,
-      "kills": 524,
-      "deaths": 370,
-      "assists": 179,
+      "maps": 36,
+      "kills": 619,
+      "deaths": 449,
+      "assists": 205,
       "rating": 1.4,
       "acs": 280,
       "damage": null,
@@ -743,6 +711,22 @@
       "source": "vlr"
     },
     {
+      "playerId": "val-31482",
+      "name": "ERIMINOS",
+      "team": "YG",
+      "game": "VALORANT",
+      "imageUrl": "",
+      "maps": 10,
+      "kills": 202,
+      "deaths": 126,
+      "assists": 77,
+      "rating": 1.4,
+      "acs": 255,
+      "damage": null,
+      "hsPercent": 35.0,
+      "source": "vlr"
+    },
+    {
       "playerId": "val-43089",
       "name": "Elle",
       "team": "VLR",
@@ -756,22 +740,6 @@
       "acs": 307,
       "damage": null,
       "hsPercent": 37.0,
-      "source": "vlr"
-    },
-    {
-      "playerId": "val-56679",
-      "name": "Kassielsy",
-      "team": "Fran",
-      "game": "VALORANT",
-      "imageUrl": "",
-      "maps": 5,
-      "kills": 101,
-      "deaths": 63,
-      "assists": 22,
-      "rating": 1.4,
-      "acs": 261,
-      "damage": null,
-      "hsPercent": 36.0,
       "source": "vlr"
     },
     {
@@ -820,6 +788,22 @@
       "acs": 293,
       "damage": null,
       "hsPercent": 36.0,
+      "source": "vlr"
+    },
+    {
+      "playerId": "val-12289",
+      "name": "siraphop",
+      "team": "Sala",
+      "game": "VALORANT",
+      "imageUrl": "",
+      "maps": 10,
+      "kills": 186,
+      "deaths": 118,
+      "assists": 68,
+      "rating": 1.39,
+      "acs": 266,
+      "damage": null,
+      "hsPercent": 20.0,
       "source": "vlr"
     },
     {
@@ -1127,6 +1111,38 @@
       "source": "vlr"
     },
     {
+      "playerId": "val-34031",
+      "name": "Inf",
+      "team": "MTV",
+      "game": "VALORANT",
+      "imageUrl": "",
+      "maps": 10,
+      "kills": 185,
+      "deaths": 113,
+      "assists": 39,
+      "rating": 1.37,
+      "acs": 279,
+      "damage": null,
+      "hsPercent": 34.0,
+      "source": "vlr"
+    },
+    {
+      "playerId": "val-41694",
+      "name": "endoist",
+      "team": "XIP",
+      "game": "VALORANT",
+      "imageUrl": "",
+      "maps": 8,
+      "kills": 166,
+      "deaths": 118,
+      "assists": 50,
+      "rating": 1.37,
+      "acs": 292,
+      "damage": null,
+      "hsPercent": 34.0,
+      "source": "vlr"
+    },
+    {
       "playerId": "val-49906",
       "name": "HoneyBunny",
       "team": "MRG",
@@ -1236,22 +1252,6 @@
       "acs": 270,
       "damage": null,
       "hsPercent": 35.0,
-      "source": "vlr"
-    },
-    {
-      "playerId": "val-29240",
-      "name": "skyppervz",
-      "team": "9ZG",
-      "game": "VALORANT",
-      "imageUrl": "",
-      "maps": 10,
-      "kills": 183,
-      "deaths": 115,
-      "assists": 65,
-      "rating": 1.36,
-      "acs": 243,
-      "damage": null,
-      "hsPercent": 38.0,
       "source": "vlr"
     },
     {
