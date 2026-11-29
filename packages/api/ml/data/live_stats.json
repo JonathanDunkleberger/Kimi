@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T12:08:04.175579+00:00",
+  "updatedAt": "2026-11-29T18:06:43.113980+00:00",
   "sources": [
     "vct_history",
     "vlr",
@@ -183,6 +183,22 @@
       "source": "vlr"
     },
     {
+      "playerId": "val-56062",
+      "name": "deviceHP",
+      "team": "FCY",
+      "game": "VALORANT",
+      "imageUrl": "https://owcdn.net/img/6ac70cb7557a8.png",
+      "maps": 9,
+      "kills": 138,
+      "deaths": 78,
+      "assists": 79,
+      "rating": 1.47,
+      "acs": 259,
+      "damage": null,
+      "hsPercent": 33.0,
+      "source": "vlr"
+    },
+    {
       "playerId": "val-72986",
       "name": "Gxxsta",
       "team": "VLR",
@@ -274,22 +290,6 @@
       "assists": 65,
       "rating": 1.44,
       "acs": 285,
-      "damage": null,
-      "hsPercent": 30.0,
-      "source": "vlr"
-    },
-    {
-      "playerId": "val-56062",
-      "name": "deviceHP",
-      "team": "FCY",
-      "game": "VALORANT",
-      "imageUrl": "https://owcdn.net/img/6ac70cb7557a8.png",
-      "maps": 7,
-      "kills": 98,
-      "deaths": 58,
-      "assists": 58,
-      "rating": 1.44,
-      "acs": 242,
       "damage": null,
       "hsPercent": 30.0,
       "source": "vlr"
@@ -436,22 +436,6 @@
       "acs": 288,
       "damage": null,
       "hsPercent": 31.0,
-      "source": "vlr"
-    },
-    {
-      "playerId": "val-75755",
-      "name": "heavenly",
-      "team": "VLR",
-      "game": "VALORANT",
-      "imageUrl": "",
-      "maps": 7,
-      "kills": 139,
-      "deaths": 88,
-      "assists": 37,
-      "rating": 1.42,
-      "acs": 276,
-      "damage": null,
-      "hsPercent": 29.0,
       "source": "vlr"
     },
     {
@@ -1252,6 +1236,22 @@
       "acs": 256,
       "damage": null,
       "hsPercent": 20.0,
+      "source": "vlr"
+    },
+    {
+      "playerId": "val-70714",
+      "name": "bloody mary",
+      "team": "VLR",
+      "game": "VALORANT",
+      "imageUrl": "",
+      "maps": 5,
+      "kills": 81,
+      "deaths": 60,
+      "assists": 51,
+      "rating": 1.36,
+      "acs": 234,
+      "damage": null,
+      "hsPercent": 28.0,
       "source": "vlr"
     },
     {
