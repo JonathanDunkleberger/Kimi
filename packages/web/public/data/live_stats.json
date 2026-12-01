@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T06:13:04.464357+00:00",
+  "updatedAt": "2026-12-01T12:10:59.543004+00:00",
   "sources": [
     "vct_history",
     "vlr",
@@ -52,6 +52,22 @@
       "acs": 329,
       "damage": null,
       "hsPercent": 29.0,
+      "source": "vlr"
+    },
+    {
+      "playerId": "val-60220",
+      "name": "Midro",
+      "team": "30AT",
+      "game": "VALORANT",
+      "imageUrl": "",
+      "maps": 7,
+      "kills": 123,
+      "deaths": 80,
+      "assists": 54,
+      "rating": 1.54,
+      "acs": 270,
+      "damage": null,
+      "hsPercent": 35.0,
       "source": "vlr"
     },
     {
@@ -604,10 +620,10 @@
       "team": "AQ",
       "game": "VALORANT",
       "imageUrl": "",
-      "maps": 36,
-      "kills": 619,
-      "deaths": 449,
-      "assists": 205,
+      "maps": 37,
+      "kills": 632,
+      "deaths": 459,
+      "assists": 209,
       "rating": 1.4,
       "acs": 280,
       "damage": null,
@@ -1252,22 +1268,6 @@
       "acs": 234,
       "damage": null,
       "hsPercent": 28.0,
-      "source": "vlr"
-    },
-    {
-      "playerId": "val-71303",
-      "name": "s1NkoFF",
-      "team": "VLR",
-      "game": "VALORANT",
-      "imageUrl": "",
-      "maps": 5,
-      "kills": 92,
-      "deaths": 68,
-      "assists": 25,
-      "rating": 1.36,
-      "acs": 259,
-      "damage": null,
-      "hsPercent": 27.0,
       "source": "vlr"
     },
     {
