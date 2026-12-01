@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T00:20:11.322046+00:00",
+  "updatedAt": "2026-12-01T06:13:04.464357+00:00",
   "sources": [
     "vct_history",
     "vlr",
@@ -364,10 +364,10 @@
       "team": "FY",
       "game": "VALORANT",
       "imageUrl": "",
-      "maps": 8,
-      "kills": 157,
-      "deaths": 100,
-      "assists": 47,
+      "maps": 11,
+      "kills": 201,
+      "deaths": 149,
+      "assists": 64,
       "rating": 1.42,
       "acs": 255,
       "damage": null,
