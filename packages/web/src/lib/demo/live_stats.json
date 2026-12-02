@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T12:11:03.111610+00:00",
+  "updatedAt": "2026-12-02T18:09:33.028308+00:00",
   "sources": [
     "vct_history",
     "vlr",
@@ -60,10 +60,10 @@
       "team": "30AT",
       "game": "VALORANT",
       "imageUrl": "",
-      "maps": 7,
-      "kills": 123,
-      "deaths": 80,
-      "assists": 54,
+      "maps": 8,
+      "kills": 146,
+      "deaths": 98,
+      "assists": 71,
       "rating": 1.54,
       "acs": 270,
       "damage": null,
@@ -151,22 +151,6 @@
       "source": "vlr"
     },
     {
-      "playerId": "val-76235",
-      "name": "chowdyy",
-      "team": "VLR",
-      "game": "VALORANT",
-      "imageUrl": "",
-      "maps": 6,
-      "kills": 131,
-      "deaths": 81,
-      "assists": 37,
-      "rating": 1.49,
-      "acs": 319,
-      "damage": null,
-      "hsPercent": 32.0,
-      "source": "vlr"
-    },
-    {
       "playerId": "val-9698",
       "name": "MonOkson",
       "team": "BXE",
@@ -231,22 +215,6 @@
       "source": "vlr"
     },
     {
-      "playerId": "val-59440",
-      "name": "bini",
-      "team": "Uppa",
-      "game": "VALORANT",
-      "imageUrl": "",
-      "maps": 6,
-      "kills": 124,
-      "deaths": 78,
-      "assists": 30,
-      "rating": 1.46,
-      "acs": 313,
-      "damage": null,
-      "hsPercent": 30.0,
-      "source": "vlr"
-    },
-    {
       "playerId": "val-75914",
       "name": "Actt",
       "team": "VLR",
@@ -295,17 +263,17 @@
       "source": "vlr"
     },
     {
-      "playerId": "val-49479",
-      "name": "Park",
-      "team": "GXR",
+      "playerId": "val-44584",
+      "name": "altG",
+      "team": "KOYI",
       "game": "VALORANT",
-      "imageUrl": "",
-      "maps": 6,
-      "kills": 119,
-      "deaths": 80,
+      "imageUrl": "https://owcdn.net/img/680403b942073.png",
+      "maps": 7,
+      "kills": 147,
+      "deaths": 93,
       "assists": 40,
       "rating": 1.44,
-      "acs": 266,
+      "acs": 288,
       "damage": null,
       "hsPercent": 27.0,
       "source": "vlr"
@@ -567,22 +535,6 @@
       "source": "vlr"
     },
     {
-      "playerId": "val-44584",
-      "name": "altG",
-      "team": "KOYI",
-      "game": "VALORANT",
-      "imageUrl": "",
-      "maps": 6,
-      "kills": 122,
-      "deaths": 82,
-      "assists": 35,
-      "rating": 1.41,
-      "acs": 287,
-      "damage": null,
-      "hsPercent": 26.0,
-      "source": "vlr"
-    },
-    {
       "playerId": "val-54195",
       "name": "kimchi",
       "team": "CCG",
@@ -807,22 +759,6 @@
       "source": "vlr"
     },
     {
-      "playerId": "val-12289",
-      "name": "siraphop",
-      "team": "Sala",
-      "game": "VALORANT",
-      "imageUrl": "",
-      "maps": 12,
-      "kills": 222,
-      "deaths": 138,
-      "assists": 76,
-      "rating": 1.39,
-      "acs": 260,
-      "damage": null,
-      "hsPercent": 21.0,
-      "source": "vlr"
-    },
-    {
       "playerId": "val-37923",
       "name": "oasis",
       "team": "Quac",
@@ -836,6 +772,22 @@
       "acs": 271,
       "damage": null,
       "hsPercent": 30.0,
+      "source": "vlr"
+    },
+    {
+      "playerId": "val-49479",
+      "name": "Park",
+      "team": "GXR",
+      "game": "VALORANT",
+      "imageUrl": "",
+      "maps": 7,
+      "kills": 135,
+      "deaths": 93,
+      "assists": 48,
+      "rating": 1.39,
+      "acs": 261,
+      "damage": null,
+      "hsPercent": 26.0,
       "source": "vlr"
     },
     {
@@ -903,6 +855,22 @@
       "source": "vlr"
     },
     {
+      "playerId": "val-75572",
+      "name": "TMS",
+      "team": "VLR",
+      "game": "VALORANT",
+      "imageUrl": "",
+      "maps": 6,
+      "kills": 101,
+      "deaths": 64,
+      "assists": 42,
+      "rating": 1.39,
+      "acs": 246,
+      "damage": null,
+      "hsPercent": 22.0,
+      "source": "vlr"
+    },
+    {
       "playerId": "val-6217",
       "name": "lula molusco",
       "team": "FDS",
@@ -916,6 +884,22 @@
       "acs": 254,
       "damage": null,
       "hsPercent": 28.0,
+      "source": "vlr"
+    },
+    {
+      "playerId": "val-12289",
+      "name": "siraphop",
+      "team": "Sala",
+      "game": "VALORANT",
+      "imageUrl": "",
+      "maps": 14,
+      "kills": 253,
+      "deaths": 158,
+      "assists": 90,
+      "rating": 1.38,
+      "acs": 262,
+      "damage": null,
+      "hsPercent": 22.0,
       "source": "vlr"
     },
     {
@@ -1204,6 +1188,22 @@
       "acs": 272,
       "damage": null,
       "hsPercent": 39.0,
+      "source": "vlr"
+    },
+    {
+      "playerId": "val-76235",
+      "name": "chowdyy",
+      "team": "VLR",
+      "game": "VALORANT",
+      "imageUrl": "",
+      "maps": 7,
+      "kills": 147,
+      "deaths": 101,
+      "assists": 45,
+      "rating": 1.37,
+      "acs": 296,
+      "damage": null,
+      "hsPercent": 32.0,
       "source": "vlr"
     },
     {
