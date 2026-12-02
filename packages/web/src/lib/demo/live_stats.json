@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T00:17:39.917683+00:00",
+  "updatedAt": "2026-12-02T06:13:08.860448+00:00",
   "sources": [
     "vct_history",
     "vlr",
@@ -260,22 +260,6 @@
       "acs": 281,
       "damage": null,
       "hsPercent": 43.0,
-      "source": "vlr"
-    },
-    {
-      "playerId": "val-7871",
-      "name": "Xeppaa",
-      "team": "ENVY",
-      "game": "VALORANT",
-      "imageUrl": "https://owcdn.net/img/679c223b5ed99.png",
-      "maps": 5,
-      "kills": 107,
-      "deaths": 68,
-      "assists": 41,
-      "rating": 1.45,
-      "acs": 264,
-      "damage": null,
-      "hsPercent": 25.0,
       "source": "vlr"
     },
     {
@@ -562,6 +546,22 @@
       "assists": 78,
       "rating": 1.41,
       "acs": 281,
+      "damage": null,
+      "hsPercent": 28.0,
+      "source": "vlr"
+    },
+    {
+      "playerId": "val-44584",
+      "name": "altG",
+      "team": "KOYI",
+      "game": "VALORANT",
+      "imageUrl": "",
+      "maps": 5,
+      "kills": 101,
+      "deaths": 69,
+      "assists": 30,
+      "rating": 1.41,
+      "acs": 293,
       "damage": null,
       "hsPercent": 28.0,
       "source": "vlr"
@@ -1095,6 +1095,22 @@
       "source": "vlr"
     },
     {
+      "playerId": "val-49479",
+      "name": "Park",
+      "team": "GXR",
+      "game": "VALORANT",
+      "imageUrl": "",
+      "maps": 5,
+      "kills": 99,
+      "deaths": 75,
+      "assists": 37,
+      "rating": 1.37,
+      "acs": 263,
+      "damage": null,
+      "hsPercent": 28.0,
+      "source": "vlr"
+    },
+    {
       "playerId": "val-60850",
       "name": "nurahh",
       "team": "ATNA",
@@ -1252,22 +1268,6 @@
       "acs": 268,
       "damage": null,
       "hsPercent": 26.0,
-      "source": "vlr"
-    },
-    {
-      "playerId": "val-48705",
-      "name": "Chaza",
-      "team": "GMX",
-      "game": "VALORANT",
-      "imageUrl": "",
-      "maps": 16,
-      "kills": 308,
-      "deaths": 196,
-      "assists": 64,
-      "rating": 1.36,
-      "acs": 255,
-      "damage": null,
-      "hsPercent": 41.0,
       "source": "vlr"
     },
     {
