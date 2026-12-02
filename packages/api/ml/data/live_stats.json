@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T18:10:02.797820+00:00",
+  "updatedAt": "2026-12-02T00:17:39.917683+00:00",
   "sources": [
     "vct_history",
     "vlr",
@@ -516,6 +516,22 @@
       "acs": 258,
       "damage": null,
       "hsPercent": 30.0,
+      "source": "vlr"
+    },
+    {
+      "playerId": "val-41798",
+      "name": "nightz",
+      "team": "C9",
+      "game": "VALORANT",
+      "imageUrl": "",
+      "maps": 6,
+      "kills": 127,
+      "deaths": 78,
+      "assists": 43,
+      "rating": 1.41,
+      "acs": 268,
+      "damage": null,
+      "hsPercent": 44.0,
       "source": "vlr"
     },
     {
@@ -1252,22 +1268,6 @@
       "acs": 255,
       "damage": null,
       "hsPercent": 41.0,
-      "source": "vlr"
-    },
-    {
-      "playerId": "val-58474",
-      "name": "tcoy",
-      "team": "SADE",
-      "game": "VALORANT",
-      "imageUrl": "",
-      "maps": 12,
-      "kills": 229,
-      "deaths": 162,
-      "assists": 90,
-      "rating": 1.36,
-      "acs": 240,
-      "damage": null,
-      "hsPercent": 40.0,
       "source": "vlr"
     },
     {
