@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T00:20:17.646082+00:00",
+  "updatedAt": "2026-12-03T06:13:21.623080+00:00",
   "sources": [
     "vct_history",
     "vlr",
@@ -468,22 +468,6 @@
       "acs": 258,
       "damage": null,
       "hsPercent": 30.0,
-      "source": "vlr"
-    },
-    {
-      "playerId": "val-41798",
-      "name": "nightz",
-      "team": "C9",
-      "game": "VALORANT",
-      "imageUrl": "",
-      "maps": 6,
-      "kills": 127,
-      "deaths": 78,
-      "assists": 43,
-      "rating": 1.41,
-      "acs": 268,
-      "damage": null,
-      "hsPercent": 44.0,
       "source": "vlr"
     },
     {
@@ -1268,6 +1252,22 @@
       "acs": 240,
       "damage": null,
       "hsPercent": 40.0,
+      "source": "vlr"
+    },
+    {
+      "playerId": "val-62052",
+      "name": "ShenSu",
+      "team": "Engi",
+      "game": "VALORANT",
+      "imageUrl": "",
+      "maps": 17,
+      "kills": 314,
+      "deaths": 221,
+      "assists": 134,
+      "rating": 1.36,
+      "acs": 251,
+      "damage": null,
+      "hsPercent": 23.0,
       "source": "vlr"
     },
     {
