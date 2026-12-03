@@ -1,27 +1,11 @@
 {
-  "updatedAt": "2026-12-03T12:10:55.594218+00:00",
+  "updatedAt": "2026-12-03T18:08:14.457926+00:00",
   "sources": [
     "vct_history",
     "vlr",
     "breakingpoint"
   ],
   "players": [
-    {
-      "playerId": "val-34827",
-      "name": "Hals",
-      "team": "FL",
-      "game": "VALORANT",
-      "imageUrl": "https://owcdn.net/img/6b0c1098728db.png",
-      "maps": 8,
-      "kills": 155,
-      "deaths": 68,
-      "assists": 67,
-      "rating": 1.72,
-      "acs": 308,
-      "damage": null,
-      "hsPercent": 30.0,
-      "source": "vlr"
-    },
     {
       "playerId": "val-49254",
       "name": "ensag",
@@ -52,22 +36,6 @@
       "acs": 329,
       "damage": null,
       "hsPercent": 29.0,
-      "source": "vlr"
-    },
-    {
-      "playerId": "val-60220",
-      "name": "Midro",
-      "team": "30AT",
-      "game": "VALORANT",
-      "imageUrl": "",
-      "maps": 8,
-      "kills": 146,
-      "deaths": 98,
-      "assists": 71,
-      "rating": 1.54,
-      "acs": 270,
-      "damage": null,
-      "hsPercent": 35.0,
       "source": "vlr"
     },
     {
@@ -151,6 +119,22 @@
       "source": "vlr"
     },
     {
+      "playerId": "val-34827",
+      "name": "Hals",
+      "team": "FL",
+      "game": "VALORANT",
+      "imageUrl": "https://owcdn.net/img/6b0c1098728db.png",
+      "maps": 11,
+      "kills": 204,
+      "deaths": 115,
+      "assists": 85,
+      "rating": 1.48,
+      "acs": 273,
+      "damage": null,
+      "hsPercent": 33.0,
+      "source": "vlr"
+    },
+    {
       "playerId": "val-9698",
       "name": "MonOkson",
       "team": "BXE",
@@ -196,6 +180,22 @@
       "acs": 264,
       "damage": null,
       "hsPercent": 29.0,
+      "source": "vlr"
+    },
+    {
+      "playerId": "val-56098",
+      "name": "netlov",
+      "team": "SLG",
+      "game": "VALORANT",
+      "imageUrl": "https://owcdn.net/img/696797411afc4.png",
+      "maps": 6,
+      "kills": 118,
+      "deaths": 63,
+      "assists": 25,
+      "rating": 1.47,
+      "acs": 290,
+      "damage": null,
+      "hsPercent": 26.0,
       "source": "vlr"
     },
     {
@@ -455,6 +455,22 @@
       "source": "vlr"
     },
     {
+      "playerId": "val-23709",
+      "name": "Jefz",
+      "team": "SLG",
+      "game": "VALORANT",
+      "imageUrl": "",
+      "maps": 6,
+      "kills": 79,
+      "deaths": 51,
+      "assists": 74,
+      "rating": 1.41,
+      "acs": 219,
+      "damage": null,
+      "hsPercent": 26.0,
+      "source": "vlr"
+    },
+    {
       "playerId": "val-36934",
       "name": "jk30",
       "team": "TwoF",
@@ -596,22 +612,6 @@
       "acs": 241,
       "damage": null,
       "hsPercent": 26.0,
-      "source": "vlr"
-    },
-    {
-      "playerId": "val-74623",
-      "name": "Magnyi",
-      "team": "FL",
-      "game": "VALORANT",
-      "imageUrl": "",
-      "maps": 8,
-      "kills": 156,
-      "deaths": 96,
-      "assists": 43,
-      "rating": 1.41,
-      "acs": 307,
-      "damage": null,
-      "hsPercent": 34.0,
       "source": "vlr"
     },
     {
@@ -820,22 +820,6 @@
       "acs": 254,
       "damage": null,
       "hsPercent": 28.0,
-      "source": "vlr"
-    },
-    {
-      "playerId": "val-12289",
-      "name": "siraphop",
-      "team": "Sala",
-      "game": "VALORANT",
-      "imageUrl": "",
-      "maps": 14,
-      "kills": 253,
-      "deaths": 158,
-      "assists": 90,
-      "rating": 1.38,
-      "acs": 262,
-      "damage": null,
-      "hsPercent": 22.0,
       "source": "vlr"
     },
     {
@@ -1268,6 +1252,22 @@
       "acs": 251,
       "damage": null,
       "hsPercent": 23.0,
+      "source": "vlr"
+    },
+    {
+      "playerId": "val-68292",
+      "name": "Imran",
+      "team": "VLR",
+      "game": "VALORANT",
+      "imageUrl": "",
+      "maps": 12,
+      "kills": 205,
+      "deaths": 149,
+      "assists": 83,
+      "rating": 1.36,
+      "acs": 256,
+      "damage": null,
+      "hsPercent": 20.0,
       "source": "vlr"
     },
     {
