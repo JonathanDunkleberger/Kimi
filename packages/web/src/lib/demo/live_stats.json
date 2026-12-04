@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T18:08:14.457926+00:00",
+  "updatedAt": "2026-12-04T00:19:07.567425+00:00",
   "sources": [
     "vct_history",
     "vlr",
@@ -1252,22 +1252,6 @@
       "acs": 251,
       "damage": null,
       "hsPercent": 23.0,
-      "source": "vlr"
-    },
-    {
-      "playerId": "val-68292",
-      "name": "Imran",
-      "team": "VLR",
-      "game": "VALORANT",
-      "imageUrl": "",
-      "maps": 12,
-      "kills": 205,
-      "deaths": 149,
-      "assists": 83,
-      "rating": 1.36,
-      "acs": 256,
-      "damage": null,
-      "hsPercent": 20.0,
       "source": "vlr"
     },
     {
