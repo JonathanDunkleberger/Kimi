@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T12:07:36.282776+00:00",
+  "updatedAt": "2026-12-05T18:06:01.491040+00:00",
   "sources": [
     "vct_history",
     "vlr",
@@ -276,22 +276,6 @@
       "acs": 255,
       "damage": null,
       "hsPercent": 34.0,
-      "source": "vlr"
-    },
-    {
-      "playerId": "val-56098",
-      "name": "netlov",
-      "team": "SLG",
-      "game": "VALORANT",
-      "imageUrl": "https://owcdn.net/img/696797411afc4.png",
-      "maps": 13,
-      "kills": 249,
-      "deaths": 144,
-      "assists": 53,
-      "rating": 1.43,
-      "acs": 280,
-      "damage": null,
-      "hsPercent": 27.0,
       "source": "vlr"
     },
     {
@@ -1268,6 +1252,22 @@
       "acs": 260,
       "damage": null,
       "hsPercent": 33.0,
+      "source": "vlr"
+    },
+    {
+      "playerId": "val-1470",
+      "name": "SimonD4rk",
+      "team": "Aven",
+      "game": "VALORANT",
+      "imageUrl": "",
+      "maps": 9,
+      "kills": 155,
+      "deaths": 94,
+      "assists": 48,
+      "rating": 1.35,
+      "acs": 257,
+      "damage": null,
+      "hsPercent": 20.0,
       "source": "vlr"
     },
     {
