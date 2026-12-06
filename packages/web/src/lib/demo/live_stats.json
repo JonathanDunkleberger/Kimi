@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T12:07:31.466533+00:00",
+  "updatedAt": "2026-12-06T18:06:21.722137+00:00",
   "sources": [
     "vct_history",
     "vlr",
@@ -759,22 +759,6 @@
       "source": "vlr"
     },
     {
-      "playerId": "val-7405",
-      "name": "Jremy",
-      "team": "RC",
-      "game": "VALORANT",
-      "imageUrl": "",
-      "maps": 14,
-      "kills": 242,
-      "deaths": 157,
-      "assists": 93,
-      "rating": 1.38,
-      "acs": 269,
-      "damage": null,
-      "hsPercent": 31.0,
-      "source": "vlr"
-    },
-    {
       "playerId": "val-41390",
       "name": "troizyyy",
       "team": "VLR",
@@ -1193,7 +1177,7 @@
     {
       "playerId": "val-68292",
       "name": "Imran",
-      "team": "VLR",
+      "team": "FC C",
       "game": "VALORANT",
       "imageUrl": "",
       "maps": 12,
@@ -1284,6 +1268,22 @@
       "acs": 292,
       "damage": null,
       "hsPercent": 36.0,
+      "source": "vlr"
+    },
+    {
+      "playerId": "val-34827",
+      "name": "Hals",
+      "team": "FL",
+      "game": "VALORANT",
+      "imageUrl": "",
+      "maps": 16,
+      "kills": 281,
+      "deaths": 186,
+      "assists": 129,
+      "rating": 1.35,
+      "acs": 254,
+      "damage": null,
+      "hsPercent": 32.0,
       "source": "vlr"
     },
     {
