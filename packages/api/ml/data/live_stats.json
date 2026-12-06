@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T06:09:16.193199+00:00",
+  "updatedAt": "2026-12-06T12:07:31.466533+00:00",
   "sources": [
     "vct_history",
     "vlr",
@@ -599,22 +599,6 @@
       "source": "vlr"
     },
     {
-      "playerId": "val-34827",
-      "name": "Hals",
-      "team": "FL",
-      "game": "VALORANT",
-      "imageUrl": "",
-      "maps": 14,
-      "kills": 246,
-      "deaths": 152,
-      "assists": 110,
-      "rating": 1.4,
-      "acs": 260,
-      "damage": null,
-      "hsPercent": 33.0,
-      "source": "vlr"
-    },
-    {
       "playerId": "val-43089",
       "name": "Elle",
       "team": "VLR",
@@ -772,6 +756,22 @@
       "acs": 254,
       "damage": null,
       "hsPercent": 28.0,
+      "source": "vlr"
+    },
+    {
+      "playerId": "val-7405",
+      "name": "Jremy",
+      "team": "RC",
+      "game": "VALORANT",
+      "imageUrl": "",
+      "maps": 14,
+      "kills": 242,
+      "deaths": 157,
+      "assists": 93,
+      "rating": 1.38,
+      "acs": 269,
+      "damage": null,
+      "hsPercent": 31.0,
       "source": "vlr"
     },
     {
