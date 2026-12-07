@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T00:15:52.495801+00:00",
+  "updatedAt": "2026-12-07T06:13:59.616896+00:00",
   "sources": [
     "vct_history",
     "vlr",
@@ -3150,7 +3150,7 @@
       "imageUrl": "",
       "maps": 25,
       "kills": 464,
-      "deaths": 390,
+      "deaths": 389,
       "assists": 179,
       "rating": 0.906,
       "acs": null,
@@ -3518,7 +3518,7 @@
       "imageUrl": "",
       "maps": 25,
       "kills": 433,
-      "deaths": 461,
+      "deaths": 460,
       "assists": 174,
       "rating": 0.804,
       "acs": null,
