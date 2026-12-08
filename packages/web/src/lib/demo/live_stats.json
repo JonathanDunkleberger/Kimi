@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T06:09:34.634533+00:00",
+  "updatedAt": "2026-12-08T12:08:18.390898+00:00",
   "sources": [
     "vct_history",
     "vlr",
@@ -500,22 +500,6 @@
       "acs": 271,
       "damage": null,
       "hsPercent": 39.0,
-      "source": "vlr"
-    },
-    {
-      "playerId": "val-56062",
-      "name": "deviceHP",
-      "team": "FCY",
-      "game": "VALORANT",
-      "imageUrl": "",
-      "maps": 11,
-      "kills": 161,
-      "deaths": 99,
-      "assists": 102,
-      "rating": 1.41,
-      "acs": 249,
-      "damage": null,
-      "hsPercent": 32.0,
       "source": "vlr"
     },
     {
@@ -1284,6 +1268,22 @@
       "acs": 254,
       "damage": null,
       "hsPercent": 32.0,
+      "source": "vlr"
+    },
+    {
+      "playerId": "val-42769",
+      "name": "wezzy",
+      "team": "VLR",
+      "game": "VALORANT",
+      "imageUrl": "",
+      "maps": 7,
+      "kills": 142,
+      "deaths": 91,
+      "assists": 46,
+      "rating": 1.35,
+      "acs": 281,
+      "damage": null,
+      "hsPercent": 27.0,
       "source": "vlr"
     },
     {
