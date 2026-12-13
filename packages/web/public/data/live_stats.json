@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T00:18:19.028111+00:00",
+  "updatedAt": "2026-12-13T06:10:47.080230+00:00",
   "sources": [
     "vct_history",
     "vlr",
@@ -3143,22 +3143,6 @@
       "source": "vct_history"
     },
     {
-      "playerId": "cod-11",
-      "name": "Dashy",
-      "team": "CDL",
-      "game": "COD",
-      "imageUrl": "",
-      "maps": 39,
-      "kills": 736,
-      "deaths": 656,
-      "assists": 277,
-      "rating": 0.908,
-      "acs": null,
-      "damage": 94694,
-      "hsPercent": null,
-      "source": "breakingpoint"
-    },
-    {
       "playerId": "val-hist-nobody",
       "name": "nobody",
       "team": "Zero Synergy",
@@ -3239,22 +3223,6 @@
       "source": "breakingpoint"
     },
     {
-      "playerId": "cod-172",
-      "name": "Mercules",
-      "team": "CDL",
-      "game": "COD",
-      "imageUrl": "",
-      "maps": 39,
-      "kills": 683,
-      "deaths": 691,
-      "assists": 302,
-      "rating": 0.873,
-      "acs": null,
-      "damage": 88072,
-      "hsPercent": null,
-      "source": "breakingpoint"
-    },
-    {
       "playerId": "cod-649",
       "name": "Leib",
       "team": "CDL",
@@ -3319,18 +3287,18 @@
       "source": "breakingpoint"
     },
     {
-      "playerId": "cod-39",
-      "name": "Huke",
+      "playerId": "cod-11",
+      "name": "Dashy",
       "team": "CDL",
       "game": "COD",
       "imageUrl": "",
-      "maps": 39,
-      "kills": 717,
-      "deaths": 653,
-      "assists": 280,
-      "rating": 0.862,
+      "maps": 42,
+      "kills": 787,
+      "deaths": 709,
+      "assists": 310,
+      "rating": 0.857,
       "acs": null,
-      "damage": 90720,
+      "damage": 102651,
       "hsPercent": null,
       "source": "breakingpoint"
     },
@@ -3415,22 +3383,6 @@
       "source": "breakingpoint"
     },
     {
-      "playerId": "cod-27",
-      "name": "Shotzzy",
-      "team": "CDL",
-      "game": "COD",
-      "imageUrl": "",
-      "maps": 39,
-      "kills": 703,
-      "deaths": 702,
-      "assists": 299,
-      "rating": 0.837,
-      "acs": null,
-      "damage": 91982,
-      "hsPercent": null,
-      "source": "breakingpoint"
-    },
-    {
       "playerId": "cod-135",
       "name": "SupeR",
       "team": "CDL",
@@ -3479,6 +3431,22 @@
       "source": "breakingpoint"
     },
     {
+      "playerId": "cod-39",
+      "name": "Huke",
+      "team": "CDL",
+      "game": "COD",
+      "imageUrl": "",
+      "maps": 42,
+      "kills": 783,
+      "deaths": 706,
+      "assists": 298,
+      "rating": 0.818,
+      "acs": null,
+      "damage": 97664,
+      "hsPercent": null,
+      "source": "breakingpoint"
+    },
+    {
       "playerId": "cod-97",
       "name": "Abuzah",
       "team": "CDL",
@@ -3511,6 +3479,22 @@
       "source": "breakingpoint"
     },
     {
+      "playerId": "cod-172",
+      "name": "Mercules",
+      "team": "CDL",
+      "game": "COD",
+      "imageUrl": "",
+      "maps": 42,
+      "kills": 748,
+      "deaths": 745,
+      "assists": 335,
+      "rating": 0.798,
+      "acs": null,
+      "damage": 96609,
+      "hsPercent": null,
+      "source": "breakingpoint"
+    },
+    {
       "playerId": "cod-190",
       "name": "Lurqxx",
       "team": "CDL",
@@ -3523,6 +3507,22 @@
       "rating": 0.798,
       "acs": null,
       "damage": 109721,
+      "hsPercent": null,
+      "source": "breakingpoint"
+    },
+    {
+      "playerId": "cod-27",
+      "name": "Shotzzy",
+      "team": "CDL",
+      "game": "COD",
+      "imageUrl": "",
+      "maps": 42,
+      "kills": 766,
+      "deaths": 759,
+      "assists": 324,
+      "rating": 0.794,
+      "acs": null,
+      "damage": 99902,
       "hsPercent": null,
       "source": "breakingpoint"
     },
@@ -3911,6 +3911,22 @@
       "source": "breakingpoint"
     },
     {
+      "playerId": "cod-178",
+      "name": "Abe",
+      "team": "CDL",
+      "game": "COD",
+      "imageUrl": "",
+      "maps": 38,
+      "kills": 675,
+      "deaths": 711,
+      "assists": 283,
+      "rating": 0.661,
+      "acs": null,
+      "damage": 86477,
+      "hsPercent": null,
+      "source": "breakingpoint"
+    },
+    {
       "playerId": "cod-250",
       "name": "Swooty",
       "team": "CDL",
@@ -3943,22 +3959,6 @@
       "source": "breakingpoint"
     },
     {
-      "playerId": "cod-84",
-      "name": "Prolute",
-      "team": "CDL",
-      "game": "COD",
-      "imageUrl": "",
-      "maps": 35,
-      "kills": 600,
-      "deaths": 645,
-      "assists": 286,
-      "rating": 0.651,
-      "acs": null,
-      "damage": 81053,
-      "hsPercent": null,
-      "source": "breakingpoint"
-    },
-    {
       "playerId": "cod-81",
       "name": "Neptune",
       "team": "CDL",
@@ -3975,18 +3975,34 @@
       "source": "breakingpoint"
     },
     {
-      "playerId": "cod-178",
-      "name": "Abe",
+      "playerId": "cod-84",
+      "name": "Prolute",
       "team": "CDL",
       "game": "COD",
       "imageUrl": "",
-      "maps": 35,
-      "kills": 622,
-      "deaths": 653,
-      "assists": 260,
+      "maps": 38,
+      "kills": 647,
+      "deaths": 704,
+      "assists": 318,
       "rating": 0.644,
       "acs": null,
-      "damage": 79321,
+      "damage": 88167,
+      "hsPercent": null,
+      "source": "breakingpoint"
+    },
+    {
+      "playerId": "cod-89",
+      "name": "Spart",
+      "team": "CDL",
+      "game": "COD",
+      "imageUrl": "",
+      "maps": 38,
+      "kills": 659,
+      "deaths": 711,
+      "assists": 281,
+      "rating": 0.642,
+      "acs": null,
+      "damage": 91018,
       "hsPercent": null,
       "source": "breakingpoint"
     },
@@ -4087,22 +4103,6 @@
       "source": "breakingpoint"
     },
     {
-      "playerId": "cod-30",
-      "name": "TJHaLy",
-      "team": "CDL",
-      "game": "COD",
-      "imageUrl": "",
-      "maps": 35,
-      "kills": 602,
-      "deaths": 691,
-      "assists": 245,
-      "rating": 0.624,
-      "acs": null,
-      "damage": 78572,
-      "hsPercent": null,
-      "source": "breakingpoint"
-    },
-    {
       "playerId": "cod-705",
       "name": "Tkay",
       "team": "CDL",
@@ -4115,6 +4115,22 @@
       "rating": 0.622,
       "acs": null,
       "damage": 51062,
+      "hsPercent": null,
+      "source": "breakingpoint"
+    },
+    {
+      "playerId": "cod-30",
+      "name": "TJHaLy",
+      "team": "CDL",
+      "game": "COD",
+      "imageUrl": "",
+      "maps": 38,
+      "kills": 654,
+      "deaths": 758,
+      "assists": 269,
+      "rating": 0.62,
+      "acs": null,
+      "damage": 85602,
       "hsPercent": null,
       "source": "breakingpoint"
     },
@@ -4147,22 +4163,6 @@
       "rating": 0.614,
       "acs": null,
       "damage": 41911,
-      "hsPercent": null,
-      "source": "breakingpoint"
-    },
-    {
-      "playerId": "cod-89",
-      "name": "Spart",
-      "team": "CDL",
-      "game": "COD",
-      "imageUrl": "",
-      "maps": 35,
-      "kills": 594,
-      "deaths": 649,
-      "assists": 256,
-      "rating": 0.612,
-      "acs": null,
-      "damage": 82112,
       "hsPercent": null,
       "source": "breakingpoint"
     }
