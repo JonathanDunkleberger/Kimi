@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T06:07:52.370886+00:00",
+  "updatedAt": "2026-12-19T12:06:18.171986+00:00",
   "sources": [
     "vct_history",
     "vlr",
@@ -556,12 +556,12 @@
       "team": "AQ",
       "game": "VALORANT",
       "imageUrl": "",
-      "maps": 41,
-      "kills": 712,
-      "deaths": 505,
-      "assists": 226,
+      "maps": 43,
+      "kills": 751,
+      "deaths": 535,
+      "assists": 246,
       "rating": 1.4,
-      "acs": 280,
+      "acs": 274,
       "damage": null,
       "hsPercent": 29.0,
       "source": "vlr"
