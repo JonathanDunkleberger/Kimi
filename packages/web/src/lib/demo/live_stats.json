@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T12:07:26.892513+00:00",
+  "updatedAt": "2026-12-23T18:06:15.262897+00:00",
   "sources": [
     "vct_history",
     "vlr",
@@ -89,7 +89,7 @@
     {
       "playerId": "val-41723",
       "name": "4z4z1",
-      "team": "VESS",
+      "team": "FA",
       "game": "VALORANT",
       "imageUrl": "https://owcdn.net/img/6b26f0bdc0065.png",
       "maps": 8,
